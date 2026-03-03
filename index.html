@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OpenClaw Journey</title>
+  <style>
+    :root{--bg:#0b1020;--card:#121a33;--text:#eaf0ff;--muted:#98a6d4;--accent:#6ee7ff;--accent2:#a78bfa}
+    *{box-sizing:border-box} body{margin:0;font-family:Inter,system-ui,Arial;background:linear-gradient(180deg,#090d1a,#0d1330);color:var(--text)}
+    .wrap{max-width:980px;margin:0 auto;padding:28px}
+    h1{font-size:clamp(30px,6vw,56px);margin:.2em 0}
+    .sub{color:var(--muted);font-size:1.1rem}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:26px 0}
+    .card{background:var(--card);border:1px solid #22315e;border-radius:16px;padding:18px}
+    .kpi{font-size:1.9rem;font-weight:700;color:var(--accent)}
+    .timeline{border-left:2px solid #2a3a72;margin:20px 0;padding-left:18px}
+    .step{margin:18px 0}
+    .tag{display:inline-block;padding:4px 10px;border-radius:999px;background:#1b2752;color:#bcd2ff;font-size:.8rem}
+    .footer{margin-top:30px;color:var(--muted);font-size:.9rem}
+    a{color:#8be9ff}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <span class="tag">OpenClaw • Journal visuel</span>
+    <h1>Comment OpenClaw a boosté mon quotidien</h1>
+    <p class="sub">Une version fun, visuelle, et sans infos confidentielles.</p>
+
+    <div class="grid">
+      <div class="card"><div class="kpi">Inbox clean</div><p>Tri massif + règles de classement claires.</p></div>
+      <div class="card"><div class="kpi">Routines auto</div><p>Briefs, rappels et suivi usage optimisés.</p></div>
+      <div class="card"><div class="kpi">Mode efficace</div><p>Décisions rapides, exécution en lots, zéro blabla.</p></div>
+    </div>
+
+    <h2>Le parcours</h2>
+    <div class="timeline">
+      <div class="step"><strong>Étape 1 — Mise en place</strong><br><span class="sub">Canal stabilisé, règles de base, ton personnalisé.</span></div>
+      <div class="step"><strong>Étape 2 — Nettoyage intelligent</strong><br><span class="sub">Classement dossiers + suppression du bruit + priorités réelles.</span></div>
+      <div class="step"><strong>Étape 3 — Automations utiles</strong><br><span class="sub">Brief matin compact, alertes consommation, dashboards.</span></div>
+      <div class="step"><strong>Étape 4 — Pilotage</strong><br><span class="sub">Ajustements continus, coût maîtrisé, sécurité renforcée.</span></div>
+    </div>
+
+    <h2>Playbook perso</h2>
+    <div class="grid">
+      <div class="card"><strong>1. Classer = sortir d’Inbox</strong><p>Pas d’archive “floue”, tout va dans un dossier.</p></div>
+      <div class="card"><strong>2. Garder ce qui sert</strong><p>Factures, voyages, école, santé, administratif utile.</p></div>
+      <div class="card"><strong>3. Supprimer le bruit</strong><p>Newsletters impersonnelles, promos, notifications creuses.</p></div>
+      <div class="card"><strong>4. Mesurer l’usage</strong><p>Vue claire 5h + hebdo sur Codex OAuth.</p></div>
+    </div>
+
+    <div class="footer">Mis en ligne automatiquement • Site statique gratuit (GitHub Pages)</div>
+  </div>
+</body>
+</html>
